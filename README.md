@@ -1,5 +1,5 @@
 # ЭТО ФОРК-ЛОКАЛИЗАЦИЯ
-[Оригинал](https://github.com/AdultCudi/real-life-overhaul)
+ЭТОТ РЕПОЗИТОРИЙ ЯВЛЯЕТСЯ ФОРКОМ. Здесь проводится полная ревизия машинного перевода, а также перевод недостающих частей. [Оригинал](https://github.com/AdultCudi/real-life-overhaul)
 
 # Real Life Overhaul
 
@@ -12,7 +12,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3816536560
 
 Задать вопросы, получить помощь и сообщить об ошибках мода: [the Real Life Overhaul Discord](https://discord.gg/tzCh2VXs9E).
 
-ЭТОТ РЕПОЗИТОРИЙ ЯВЛЯЕТСЯ ФОРКОМ С РУССКОЙ ЛОКАЛИЗАЦИЕЙ. Проводится полная ревизия машинного перевода, а также перевод недостающих частей.
+
 
 ## Status
 
