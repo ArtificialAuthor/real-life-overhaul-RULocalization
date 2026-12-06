@@ -1,18 +1,15 @@
-# ЭТО ФОРК-ЛОКАЛИЗАЦИЯ
-ЭТОТ РЕПОЗИТОРИЙ ЯВЛЯЕТСЯ ФОРКОМ. Здесь проводится полная ревизия машинного перевода, а также перевод недостающих частей. [Оригинал](https://github.com/AdultCudi/real-life-overhaul)
-
 # Real Life Overhaul
 
-Крупный мод для игры [Big Ambitions](https://store.steampowered.com/app/1331550/Big_Ambitions/), который добавляет больше возможностей в город: камера теперь следует за персонажем, на улицах случаются происшествия, преступления, появляются патрули полиции, проводятся заседания судов, ходят автобусы и ещё много чего. Дома также появилось больше возможностей: заведите семью, друзей, получите образования и стройте карьеру. Также изменяет экономическую систему: вводит фондовый рынок, кредитование, налоги, а также множество расширений для вашего бизнеса, от сотрудников до продвижения собственного бреда и технологической фирмы. Каждая механика мода может быть включена и выключена отдельно.
+A mod for [Big Ambitions](https://store.steampowered.com/app/1331550/Big_Ambitions/) that adds everyday life to the city: a camera behind your character, accidents, crime, police and courts, buses and driving, a home, a family and friends, courses and careers, credit, a city economy and a stock market, and much more for your businesses, from staff and brands to a tech firm. Every part can be switched off by itself.
 
-**Подписывайтесь в Steam Workshop:**
+**To play it, subscribe on the Steam Workshop:**
 https://steamcommunity.com/sharedfiles/filedetails/?id=3816536560
 
-**Или установите, скачав из GitHub:** скачайте и запустите `setup.exe` [отсюда](https://github.com/AdultCudi/real-life-overhaul/releases/latest), либо скачайте архив и следуйте инструкции в [INSTALL.md](INSTALL.md) для правильной установки.
+**Or install it without the Workshop:** run `setup.exe` from [the latest release](https://github.com/AdultCudi/real-life-overhaul/releases/latest). [INSTALL.md](INSTALL.md) has the steps, and how to install from the zip by hand.
 
-Задать вопросы, получить помощь и сообщить об ошибках мода: [the Real Life Overhaul Discord](https://discord.gg/tzCh2VXs9E).
+Questions, help and bug reports: [the Real Life Overhaul Discord](https://discord.gg/tzCh2VXs9E).
 
-
+This repository is the source. You only need it to read the code, report a problem in detail, or contribute.
 
 ## Status
 
